@@ -1,0 +1,424 @@
+body {
+    background-color: #201F26;
+     padding-top: 100px; 
+}
+
+.menu-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.menu-nav a {
+    text-decoration: none;
+    color: #BF814B;
+    font-size: 2.5em;
+    transition: color 0.2s ease
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #201F26;
+    justify-content: space-between;
+    height: 4vw;
+}
+.menu-nav h2{
+    color: white;
+    margin-top: 0.6rem;
+    font-size: 4rem;
+
+}
+.destaque-vermelho{
+    color:#D94848
+}
+h1{
+    color: white;
+    font-size: 7.5em;
+    margin: 0;
+}
+hr{
+    border: none;
+    height: 1px;
+    background-color: #BF814B;
+   
+}
+.comeco{
+display: flex;
+flex-direction: row;
+
+justify-content: space-between;
+}
+.comeco img{
+  width: 10vw;
+border: #D94848 solid;
+border-width: 1vw;
+margin-right: 15px;
+
+}
+.titulos{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.titulos h2{
+    color: #BF814B;
+    font-size: 3rem;
+}
+h2{
+    margin: 0;
+    font-size: 2rem;
+}
+.intro h3{
+    color: #D94848;
+    font-size: 3.5rem;
+}
+p{
+    color: white;
+    font-size: 2rem;
+}
+.intro{
+    width: 50vw;
+    margin-top: 0;
+
+}
+
+.passado img{
+    width:20vw;
+    border:#BF814B solid ;
+    border-width: 1vw;
+
+}
+.passado {
+    display: flex;
+    flex-direction: row-reverse;
+  
+  
+    
+};
+.passado-txt{
+    display: flex;
+    flex-direction: column;
+   
+}
+.passado-img{
+    margin-right: 10vw;
+   margin-left:5vw;
+   margin-top: 6vw;
+
+}
+#passado-titulo{
+    color: #BF814B;
+    font-size: 3rem;
+    
+}
+.presente-txt{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5vw;
+   
+}
+.presente-img{
+    margin-right: 10vw;
+   margin-left:5vw;
+   margin-top: 6vw;
+
+}
+.presente{
+     display: flex;
+    flex-direction: row;
+
+}
+.presente img{
+    width:20vw;
+    border: #D94848 solid ;
+    border-width: 1vw;
+    margin-bottom: 5vw;
+
+}
+#presente-titulo{
+    color: #D94848;
+    font-size: 3rem;
+    margin-bottom: 0;
+    text-align: end;
+    margin-right: 7vw;
+}
+.futuro-txt{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5vw;
+   
+}
+.futuro-img{
+    margin-right: 10vw;
+   margin-left:5vw;
+   margin-top: 6vw;
+
+}
+.futuro{
+     display: flex;
+    flex-direction: row-reverse;
+    margin-bottom: 0;
+
+}
+.futuro img{
+    width:20vw;
+    border: #BF814B solid ;
+    border-width: 1vw;
+    margin-bottom: 7vw
+   ;
+}
+#titulo-futuro{
+    color: #BF814B;
+    font-size: 3rem;
+    margin-bottom: 0; ;
+}
+.rodape{
+    background-color: #D94848;
+    color: white;
+    text-align: center;
+    height: 3vw;
+    margin: 0;
+}
+#rodape-txt{
+    display: flex;
+   margin-top: 1.5vw;
+    justify-content: center;
+}
+a {
+    color: #BF814B; 
+    text-decoration: none; 
+    transition: color 0.2s ease; 
+  }
+
+  a:hover {
+    color: #D94848; 
+  }
+  #galeria-subtitulo{
+    color: #D94848;
+    font-size: 2.5rem;
+  }
+  .galeria img {
+    width: 23vw;
+    border: #BF814B solid 0.5vw;
+    display: block; 
+  }
+  .galeria section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+  .galeria figure {
+    margin: 0;
+  }
+  figcaption{
+    color: white;
+    font-size: 1.5rem;
+  }
+  #mine{
+    width: 20vw;
+  }
+
+
+
+  /* 
+   TABLET (até 1024px)
+   */
+@media (max-width: 1024px) {
+    body {
+        padding-top: 110px;
+    }
+
+    .menu-nav {
+        flex-wrap: wrap;
+        padding: 10px 16px;
+    }
+
+    .menu-nav h2 {
+        font-size: 2.2rem;
+        margin-top: 0;
+    }
+
+    .menu-nav ul {
+        gap: 14px;
+        padding-left: 0;
+        margin: 6px 0 0 0;
+        flex-wrap: wrap;
+    }
+
+    .menu-nav a {
+        font-size: 1.2rem;
+    }
+
+    h1 {
+        font-size: 4rem;
+    }
+
+    .titulos h2 {
+        font-size: 2rem;
+    }
+
+    .comeco img {
+        width: 22vw;
+    }
+
+    .intro {
+        width: 85vw;
+    }
+
+    .intro h3,
+    #passado-titulo,
+    #presente-titulo,
+    #titulo-futuro {
+        font-size: 2.2rem;
+    }
+
+    p {
+        font-size: 1.3rem;
+    }
+
+    .passado img,
+    .presente img,
+    .futuro img {
+        width: 32vw;
+    }
+
+    .passado-img,
+    .presente-img,
+    .futuro-img {
+        margin: 20px;
+    }
+
+    .galeria img,
+    #mine {
+        width: 40vw;
+    }
+
+    figcaption {
+        font-size: 1.2rem;
+    }
+}
+
+/* 
+   CELULAR (até 768px)*/
+@media (max-width: 768px) {
+    body {
+        padding-top: 125px;
+    }
+
+    .menu-nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 8px 12px;
+    }
+
+    .menu-nav h2 {
+        font-size: 1.6rem;
+        margin: 0;
+    }
+
+    .menu-nav ul {
+        justify-content: center;
+        gap: 10px;
+        margin: 6px 0 0 0;
+        padding: 0;
+        flex-wrap: wrap;
+    }
+
+    .menu-nav a {
+        font-size: 0.95rem;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    .titulos h2 {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+
+    .comeco {
+        flex-direction: column;
+        gap: 16px;
+        padding: 0 12px;
+    }
+
+    .comeco img {
+        width: 45vw;
+        margin-right: 0;
+    }
+
+    .intro {
+        width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    .intro h3,
+    #passado-titulo,
+    #presente-titulo,
+    #titulo-futuro {
+        font-size: 1.8rem;
+        text-align: left;
+        margin-right: 0;
+    }
+
+    p {
+        font-size: 1.05rem;
+        line-height: 1.5;
+        padding: 0 8px;
+    }
+
+    .passado,
+    .presente,
+    .futuro {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 12px;
+    }
+
+    .passado-txt,
+    .presente-txt,
+    .futuro-txt {
+        margin-top: 12px;
+    }
+
+    .passado-img,
+    .presente-img,
+    .futuro-img {
+        margin: 16px 0;
+    }
+
+    .passado img,
+    .presente img,
+    .futuro img {
+        width: 75vw;
+        margin-bottom: 12px;
+    }
+
+    #galeria-subtitulo {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    .galeria img,
+    #mine {
+        width: 85vw;
+    }
+
+    figcaption {
+        font-size: 1rem;
+        text-align: center;
+        margin-top: 6px;
+    }
+}
